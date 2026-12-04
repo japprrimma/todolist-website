@@ -993,3 +993,95 @@ body.locked .toast {
   color: var(--ink);
   cursor: pointer;
 }
+
+/* ===== mobile fixes ===== */
+[hidden] {
+  display: none !important;
+}
+.col {
+  grid-template-columns: minmax(0, 1fr);
+}
+@media (max-width: 1100px) {
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 760px) {
+  .top {
+    gap: 8px;
+  }
+  .search {
+    flex: 1 1 100%;
+    min-width: 0;
+  }
+  .tools {
+    display: flex;
+    gap: 6px;
+    padding: 6px;
+    margin-right: auto;
+  }
+  .sq {
+    width: 38px;
+    height: 38px;
+  }
+  .mylist {
+    display: flex;
+    font-size: 16px;
+    padding: 4px 6px 0;
+  }
+  .lists {
+    display: flex;
+    gap: 6px;
+    padding: 6px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  .lists .lrow {
+    display: flex;
+    flex: none;
+  }
+  .lists button {
+    padding: 8px 12px;
+    gap: 8px;
+    font-size: 14px;
+    white-space: nowrap;
+  }
+  .lists .lnew {
+    flex: none;
+    width: 150px;
+  }
+  .search input,
+  .add input,
+  .chip select,
+  .chip input {
+    font-size: 16px;
+  }
+}
+.tl {
+  grid-template-columns: minmax(0, 1fr);
+}
+@media (max-width: 760px) {
+  .avatar svg.i {
+    display: none;
+  }
+  .pill2 button {
+    width: 32px;
+    height: 32px;
+  }
+  .task {
+    gap: 10px;
+    padding: 10px;
+  }
+  .nm {
+    white-space: normal;
+    display: -webkit-box;
+    line-clamp: 2;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+  }
+  .due {
+    min-width: 0;
+    gap: 6px;
+    padding: 6px 10px;
+  }
+}
